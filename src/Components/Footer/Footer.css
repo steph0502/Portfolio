@@ -1,0 +1,100 @@
+.footer {
+    display: flex;
+    justify-content: center;
+    margin: 80px 170px;
+    flex-direction: column;
+}
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #A0A0A0;
+    margin: 30px 0;
+}
+.footer-top .contain-left h1 {
+    position: relative;
+    font-size: 25px;
+    font-weight: 900;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+.footer-top .contain-left span {
+    color: rgb(213, 111, 64);
+}
+.footer-top .contain-left h1 img {
+    position: absolute;
+    bottom: 0px;
+    right: 0;
+    width: 50px;
+}
+.footer-top .contain-left p {
+    width: 80%;
+    font-size: 18px;
+}
+.contain-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    gap: 20px;
+}
+.contain-right input {
+    border: none;
+    padding: 20px 20px 20px 60px;
+    border-radius: 50px;
+    color: #A0A0A0;
+    background-color: #32323c;
+    outline: none;
+    font-family: 'outfit';
+    font-size: 18px;
+    transition: 0.1s;
+}
+.contain-right input:hover {
+    border: 2px solid white;
+}
+.contain-right button {
+    border: none;
+    color: white;
+    border-radius: 50px;
+    background: linear-gradient(264deg, #DF8908 -5.09%, #BA15FF 106.28%);
+    padding: 20px 50px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contain-right button:hover {
+    transform: scale(1.1);
+}
+.contain-right .user {
+    position: absolute;
+    left: 20px;
+    color: #A0A0A0;
+}
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+.footer-bottom .policy {
+    display: flex;
+    gap: 50px;
+}
+@media(max-width: 768px) {
+    .footer {
+        gap: 50px;
+        margin: 50px 70px;
+        align-items: start
+    }
+    .footer-top {
+        flex-direction: column;
+        gap: 50px;
+    }
+    .footer-bottom {
+        flex-direction: column-reverse;
+        gap: 50px;
+    }
+    .contain-right .user {
+        left: 50px;
+    }
+}
